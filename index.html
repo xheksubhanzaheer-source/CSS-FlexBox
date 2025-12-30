@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Flexbox </title>
+    <style>
+        .container {
+            border: 2px solid rgb(241, 14, 14);
+            display: flex;
+            height: 800vh;
+            justify-content: center;
+            align-items: center;
+            /* flex-direction: column; */
+            flex-wrap: wrap;
+            align-content: center;
+            /* there is no justify items in flexbos */
+            gap: 30px;
+        }
+
+        .items {
+            height: 300px;
+            width: 400px;
+            background-color: blueviolet;
+            border: 2px solid black;
+            /* margin: 4px; */
+            /* row-gap: 40px;
+            column-gap: 10px; */
+            gap: 40px 10px;
+        }
+        .order-2{
+            background-color: antiquewhite;
+        }
+        .item1{
+            flex-grow: 10;
+            align-self: flex-end;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main>
+        <div class="container">
+            <div class="items item1"></div>
+            <div class="items item2"></div>
+            <div class="items item3"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+            <div class="items"></div>
+        </div>
+    </main>
+</body>
+
+</html>
